@@ -45,9 +45,6 @@
 			"move" : "TREEMOVE.wav",
 			"wince" : "TREEWNCE.wav"
 		},
-		"upgrades" : [
-			"tumBogatyr"
-		],
 		"speed" : 7,
 		"abilities" : {
 			"bindOnAttack" : {
