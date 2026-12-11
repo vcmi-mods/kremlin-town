@@ -58,8 +58,11 @@
 				"type" : "BLOCKS_RETALIATION"
 			},
 			"summonGuardians" : {
-				"type" : "SUMMON_GUARDIANS",
-				"subtype" : "rusCotGuard",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "summonGuardians",
+				"addInfo" : {
+					"creature" : "kremlin-town:rusCotGuard"
+				},
 				"val" : 20
 			}
 		},
@@ -190,8 +193,11 @@
 			},
 			{
 				"bonus" : {
-					"type" : "SUMMON_GUARDIANS",
-					"subtype" : "rusCotGuard"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "summonGuardians",
+					"addInfo" : {
+						"creature" : "kremlin-town:rusCotGuard"
+					}
 				},
 				"values" : [
 					20,

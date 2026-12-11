@@ -1,5 +1,5 @@
 {
 	"kremlin-town:kremlin" : {
-		"nativeTerrain" : "meadow"
+		"nativeTerrain" : ["meadow"]
 	}
 }

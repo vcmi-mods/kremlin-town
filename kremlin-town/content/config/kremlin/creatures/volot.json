@@ -52,8 +52,12 @@
 		"speed" : 10,
 		"abilities" : {
 			"palach" : {
-				"type" : "ENCHANTED",
-				"subtype" : "slayer",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "core:slayer",
+					"massive" : false
+				},
 				"val" : 3
 			},
 			"retaliateAlways" : {

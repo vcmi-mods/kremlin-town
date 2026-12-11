@@ -54,7 +54,6 @@
 		"specialty" : {
 			"bonuses" : {
 				"stoneSkin" : {
-					"addInfo" : 0,
 					"subtype" : "stoneSkin",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}

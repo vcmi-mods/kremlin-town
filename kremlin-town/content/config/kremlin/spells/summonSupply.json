@@ -42,13 +42,18 @@
 					"smart" : true
 				},
 
-				"effects" : {
-					"addSummon" : {
-						"propagator" : "HERO",
-						"sourceType" : "CREATURE_ABILITY",
-						"type" : "SPELL",
-						"subtype" : "summonTree",
-						"val" : 0
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"addSummon" : {
+								"propagator" : "HERO",
+								"sourceType" : "CREATURE_ABILITY",
+								"type" : "SPELL",
+								"subtype" : "summonTree",
+								"val" : 0
+							}
+						}
 					}
 				}
 			},

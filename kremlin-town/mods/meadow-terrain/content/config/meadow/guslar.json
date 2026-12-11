@@ -42,7 +42,7 @@
 
 				"onVisitedMessage" : "The sound of music brings you to a small garden, where you see an old man sitting on a stone and playing something on his instrument. \"I have nothing for you. Please come back next week.\"",
 				"resetParameters" : {
-					"period" : 7,
+					"days" : 7,
 					"visitors" : true,
 					"rewards" : true
 				},
