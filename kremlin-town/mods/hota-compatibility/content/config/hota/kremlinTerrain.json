@@ -1,6 +1,8 @@
 {
 	"kremlin-town:kremlin" : {
 		"boat" : "boatConflux",
-		"nativeTerrain" : ["highlands"]
+		"nativeTerrain" : [
+			"highlands"
+		]
 	}
 }
