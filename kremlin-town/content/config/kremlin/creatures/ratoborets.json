@@ -139,8 +139,12 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "bless"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {
+						"spell" : "core:bless",
+						"massive" : false
+					}
 				},
 				"values" : [
 					0,
@@ -158,7 +162,7 @@
 			{
 				"bonus" : {
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"description" : "PLACEHOLDER",
 					"val" : 0
 				},

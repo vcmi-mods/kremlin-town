@@ -17,8 +17,12 @@
 				"type" : "NO_MELEE_PENALTY"
 			},
 			"supply" : {
-				"type" : "ENCHANTED",
-				"subtype" : "summonSupply",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "kremlin-town:summonSupply",
+					"massive" : false
+				},
 				"val" : 0,
 				"limiters" : [
 					{
